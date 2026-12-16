@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Module 1: AI as a Capability</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="index.html">ACCT/MIS 4420 · 5420</a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="module-1.html" aria-current="page">Module 1</a><a href="module-2.html">Module 2</a><a href="module-3.html">Module 3</a><a href="module-4.html">Module 4</a><a href="module-5.html">Module 5</a><a href="module-6.html">Module 6</a><a href="module-7.html">Module 7</a><a href="module-8.html">Module 8</a><a href="module-9.html">Module 9</a><a href="module-10.html">Module 10</a><a href="policy.html">AI Policy</a><a href="technique-map.html">Technique Map</a></nav>
+</div></header>
+
+<div class="progress-wrap"><div class="wrap">
+  <div class="track" aria-hidden="true"><div class="fill" id="fill"></div>
+    <svg class="car" id="car" viewBox="0 0 64 28" aria-hidden="true"><path d="M4 20c0-3 2-5 5-6l9-1 8-6c1-1 3-1 4-1h12c2 0 3 1 4 2l5 5 9 1c2 0 4 2 4 4v3c0 1-1 2-2 2H6c-1 0-2-1-2-2z" fill="#C8102E" stroke="#fff" stroke-width="1.5"/><path d="M26 8h10c1 0 2 0 3 1l3 3H22z" fill="#F1BE48"/><circle cx="18" cy="23" r="5" fill="#222" stroke="#fff" stroke-width="1.5"/><circle cx="48" cy="23" r="5" fill="#222" stroke="#fff" stroke-width="1.5"/></svg>
+  </div>
+  <div class="steps-dots" id="dots"></div>
+</div></div>
+
+<main><div class="wrap">
+<span class="pill">Module 1 · Week 1 · Tallgrass Advisory training</span>
+<h1 style="margin:10px 0 4px">AI as a Capability</h1>
+<p class="hint">You will be able to describe what AI does well and where it fails, sort real finance tasks, test AI and check its output, and apply the Velox Responsible AI Policy. Plan for about 6.5 hours. Your progress saves automatically in this browser; check the Auto-save bar at the top of the page: it must say ON (green) each time you work.</p>
+
+<!-- STEP 1 -->
+<section class="step" data-step="1" aria-labelledby="h1">
+  <h2 id="h1">Step 1 · Mission brief <span class="time">· 0.25 hr</span></h2>
+  <div class="video" id="videoBox"><div><b>Module 1 video from your instructor</b><br><span class="hint" style="color:#ddd">The video will appear here. If it does not, tell your instructor and keep going; Priya's message below covers the key points.</span></div></div>
+  <p class="hint" id="videoHelp">Click the <b>play</b> button on the video to watch it. Prefer to read? Use the buttons below.</p>
+  <p class="dl-row">
+    <a class="btn btn-ghost btn-sm" href="downloads/module-1-video-transcript.pdf" download>Download the video transcript (PDF)</a>
+    <a class="btn btn-ghost btn-sm" href="downloads/module-1-slides.pptx" download>Download the slides (PowerPoint)</a>
+  </p>
+  <div class="cfo"><b>From the CFO, Priya Natarajan</b><br>Welcome to Velox Motorworks. You are joining us at the right moment. Last quarter, one of our competitors cut its month-end close (the accounting process of finalizing the books each month) in half by putting AI to work across finance. We intend to do better. You are the first hire class in our AI-first finance program, and I expect you to walk into every task asking one question: <b>how can AI help me do this?</b> For the next three weeks, Tallgrass Advisory, the AI firm we've partnered with, will train you. Then you will rotate through our finance teams and put that training to work. Use AI boldly, check it carefully, and follow our Responsible AI Policy (you will read it in Step 4) every time. I look forward to your first recommendations.</div>
+  <div class="jordan"><div class="face" aria-hidden="true">JR</div><div class="bubble"><b class="who">Jordan</b>Welcome to Tallgrass. This week we start with the most useful question you'll ever ask at work: <i>how can AI help me do this?</i> By the end of this module you'll hand Priya a one-page memo showing exactly where AI fits in Velox finance. Let's go.</div></div>
+  <p class="hint">Jordan Reyes is a fictional character presented by an AI avatar.</p>
+  <div class="card">
+    <h3>Module 1 at a glance</h3>
+    <p><b>What you will produce:</b> one Word document (it builds itself from what you type on this page) that you upload to Canvas. It contains your sort of the 10 Velox tasks, three tests of AI, an ethics answer, a one-page memo to Priya, and a list of the AI tools you used.</p>
+    <p><b>What you need:</b> your own paid Claude account (claude.ai), Excel or Google Sheets, and your Canvas login. Use Chrome or Edge on a computer and keep Auto-save ON (the bar at the top of the page) so your progress is still here.</p>
+    <p><b>The 8 steps:</b> 1 Mission brief (0.25 hr) · 2 Try it first (0.75 hr) · 3 Learn (1.25 hr) · 4 Ethics checkpoint (0.5 hr) · 5 First attempt and coach feedback (2.25 hr) · 6 Mastery attempt (0.75 hr) · 7 Quiz (0.5 hr) · 8 Reflection (0.25 hr). Total: about 6.5 hours.</p>
+  </div>
+  <label class="check" data-req-box><input type="checkbox" data-save="s1.ready" data-req> <span>I watched the video and read Priya's message.</span></label>
+  <label class="check" data-req-box><input type="checkbox" data-save="s1.ack" data-req> <span>I will use <b>Google Chrome or Microsoft Edge on a computer</b> for this course. I understand that my work is kept in that browser, and that I must <b>click Turn on automatic saving</b> (the button at the bottom left of the page) so a copy of my work is saved to a file on my computer. I will not clear my browser data until I have uploaded my Word file to Canvas.</span></label>
+</section>
+
+<!-- STEP 2 -->
+<section class="step" data-step="2" aria-labelledby="h2s">
+  <h2 id="h2s">Step 2 · Try it first <span class="time">· 0.75 hr</span></h2>
+  <div class="jordan"><div class="face" aria-hidden="true">JR</div><div class="bubble"><b class="who">Jordan</b>Before I teach you anything, try something. <b>Open Claude</b> and ask it to do this one: <b>explain why Velox's gross margin fell from Q2 to Q3, using the figures below</b>. <b>Write your own request to Claude</b> (a prompt). Don't overthink it; the point is to see what happens. The button below copies only the data. (This is one of the 10 tasks you will sort in Step 5, so what you learn here will help you later.)</div></div>
+  <div class="card">
+    <table class="t"><tr><th></th><th>Q2</th><th>Q3</th></tr>
+    <tr><td>Revenue ($ millions)</td><td>352</td><td>338</td></tr>
+    <tr><td>Cost of goods sold ($ millions)</td><td>246</td><td>250</td></tr>
+    <tr><td>Cars sold</td><td>1,280</td><td>1,210</td></tr></table>
+    
+    <p class="hint"><b>Gross margin</b> = (revenue − cost of goods sold) ÷ revenue. It shows how much of each sales dollar is left after the direct cost of making the cars.</p>
+    <p class="hint">Notes from Cost and Planning (the Velox team that tracks what cars cost to build): a new tariff (a tax on imports) on imported carbon-fiber panels began in Q3, and the plant's fixed overhead (costs like plant rent that do not change with the number of cars built) did not change.</p>
+  </div>
+  <div class="card">
+    <h3>How to do this</h3>
+    <ol class="steps-list">
+      <li>Click <b>Open Claude in a new tab</b> (the button just below). <b>Sign in</b> with your own Claude account and click <b>New chat</b>.<br><a class="btn btn-ghost btn-sm" href="https://claude.ai" target="_blank" rel="noopener">Open Claude in a new tab</a></li>
+      <li>Click <b>Copy the data</b>. Claude cannot see this page, so the numbers must go into your message.<br><button class="btn btn-gold btn-sm" type="button" data-copy="#p2text">Copy the data</button></li>
+      <li>In the Claude chat box, <b>type your own request in your own words</b> (the task: explain why Velox's gross margin fell from Q2 to Q3). Then <b>press Shift+Enter</b> for a new line, <b>paste the data</b> (Ctrl+V on Windows, Cmd+V on Mac), and <b>press Enter</b> to send.</li>
+      <li><b>Read the answer</b>, then <b>answer the three questions below</b> in your own words.</li>
+    </ol>
+    <details><summary>See what will be copied</summary><div class="copybox" id="p2text">Data:
+- Revenue: Q2 $352 million, Q3 $338 million
+- Cost of goods sold: Q2 $246 million, Q3 $250 million
+- Cars sold: Q2 1,280, Q3 1,210
+
+Notes from Cost and Planning: a new tariff on imported carbon-fiber panels began in Q3, and the plant's fixed overhead did not change.</div></details>
+  </div>
+  <div class="turn"><span class="tag">Your turn</span>
+    <label class="lbl" for="t2a">1. What did AI do well?</label>
+    <textarea id="t2a" data-save="s2.a" data-min="15" data-req></textarea>
+    <label class="lbl" for="t2b">2. What did it get wrong, assume, or leave out?</label>
+    <textarea id="t2b" data-save="s2.b" data-min="15" data-req></textarea>
+    <label class="lbl" for="t2c">3. How would you check whether its explanation is right?</label>
+    <textarea id="t2c" data-save="s2.c" data-min="15" data-req></textarea>
+  </div>
+  <p class="hint">These answers are saved in your browser and are not graded on their own. They are your starting point: in Step 3 you will learn the checks that answer question 3, and in Step 8 you will use them to reflect. Hint for question 2: <b>work out the gross margin percentage</b> for each quarter yourself, then compare with these: Q2 is 30.1%, Q3 is 26.0%. See whether Claude's explanation accounts for the whole drop.</p>
+</section>
+
+<!-- STEP 3 -->
+<section class="step" data-step="3" aria-labelledby="h3s">
+  <h2 id="h3s">Step 3 · Learn <span class="time">· 1.25 hr</span></h2>
+  <h3>3a. What generative AI is</h3>
+  <p>A large language model (LLM) predicts likely next words from patterns in huge amounts of text. That is why it writes fluently and explains concepts well, and why it can <b>sound confident while being wrong</b>. Claude is a large language model, and so are ChatGPT and Gemini.</p>
+  <div class="turn"><span class="tag">Your turn</span>
+    <p>Your manager says, "AI looked it up, so it's correct." Is that a safe assumption? (<b>Click an answer</b> to see right away whether you were correct. Practice questions are not graded.)</p>
+    <div class="qc" data-id="q3a" data-h="3b77b8f11c68efa8b6213ef71668b9e20d758cd7de65a599e28a929452967557" data-req>
+      <div class="choices"><button class="choice" data-i="0">Yes, AI looks things up</button><button class="choice" data-i="1">No, AI predicts likely words and can be wrong</button></div>
+      <div class="fb" data-ok="Right. AI generates likely text; it does not guarantee a fact. Fluent is not the same as correct." data-no="Not quite. Think about how AI produces its answers: by predicting likely words, not by checking facts."></div>
+    </div>
+    <label class="lbl" for="t3a">In one sentence, why? (Saved in your browser, not graded.)</label>
+    <textarea id="t3a" data-save="s3.a" data-min="15" data-req style="min-height:60px"></textarea>
+  </div>
+
+  <h3>3b. Where AI is strong</h3>
+  <p>Drafting, summarizing, explaining, translating, organizing, brainstorming, and a first pass at data you give it. In finance, that is hours back every week.</p>
+
+  <h3>3c. Where AI needs checking</h3>
+  <p>Large calculations, <b>current facts</b> like tax rates, <b>citations</b>, and anything it <b>cannot see</b>, such as Velox's own records. When AI fills a gap with something made up, that is called a <b>hallucination</b>. "Large" calculations means multi-step or high-volume math: AI can slip, so recompute it. Always check a fact against the <b>original source</b>, the agency or document that publishes it.</p>
+  <div class="turn"><span class="tag">Your turn</span>
+    <p>Suppose you ask AI for the current Iowa corporate income tax rate. Where would you check its answer?</p>
+    <div class="qc" data-id="q3c" data-h="1f9f6264d7781339038fc98ec69f58ddc53badd587c61b8dc4b7f9f661c8e6a5" data-req>
+      <div class="choices"><button class="choice" data-i="0">Ask a second chatbot</button><button class="choice" data-i="1">The Iowa Department of Revenue's website</button><button class="choice" data-i="2">A blog post that mentions the rate</button><button class="choice" data-i="3">Last year's tax return</button></div>
+      <div class="fb" data-ok="Yes. Go to the primary source, the agency that sets and publishes the rate." data-no="Close, but another chatbot can repeat the same mistake, and blogs and old returns may be out of date. Which source is the authority?"></div>
+    </div>
+  </div>
+
+  <h3>3d. The three-way sort</h3>
+  <p>Every task gets AI help. The question is <b>how much you check</b> and <b>who owns the decision</b>. A rule of thumb: if a mistake would cost money or reach people outside Velox, a person at least checks. If the task needs judgment or a signature, a person decides. There is often more than one defensible answer, so your reasoning matters most.</p>
+  <table class="t"><tr><th>Category</th><th>Meaning</th><th>Example</th></tr>
+  <tr><td><b>AI does it well</b></td><td>Low risk; a quick read is enough</td><td>Drafting a routine email</td></tr>
+  <tr><td><b>AI helps, a person checks</b></td><td>AI does the work; you verify facts and numbers</td><td>Summarizing an internal policy memo for a coworker</td></tr>
+  <tr><td><b>AI assists, a person decides</b></td><td>AI prepares the analysis; a named person makes the judgment or signs</td><td>Recommending a receivable write-off</td></tr></table>
+  <div class="turn"><span class="tag">Your turn</span>
+    <p><b>Sort this practice task:</b> <b>"Draft talking points for the plant manager's weekly team huddle (a short meeting with the plant's own employees)."</b></p>
+    <div class="qc" data-id="q3d" data-h="2ab95ebc2cb05608e8ccb12cecebb87f6db0502b94c1c0e01b30f5c1308b74da" data-req>
+      <div class="choices"><button class="choice" data-i="0">AI does it well</button><button class="choice" data-i="1">AI helps, a person checks</button><button class="choice" data-i="2">AI assists, a person decides</button></div>
+      <div class="fb" data-ok="Yes, with a quick read for tone. The words stay inside Velox and the stakes are low. If the talking points quoted Velox's financial results, or were going to people outside Velox, they would move to 'a person checks,' because AI cannot verify those figures." data-no="Think about the risk. AI drafts talking points quickly, they stay inside Velox, and the stakes are low. What would make you check more?"></div>
+    </div>
+  </div>
+</section>
+
+<!-- STEP 4 -->
+<section class="step" data-step="4" aria-labelledby="h4s">
+  <h2 id="h4s">Step 4 · Ethics checkpoint <span class="time">· 0.5 hr</span></h2>
+  <div class="jordan"><div class="face" aria-hidden="true">JR</div><div class="bubble"><b class="who">Jordan</b>AI champions are the people who use AI the most <i>and</i> use it responsibly. The <a href="policy.html" target="_blank" rel="noopener">Velox Responsible AI Policy</a> is how we do both. <b>Read it</b> (it is short), then <b>try these two</b>. In Step 5 you will upload a copy of it to your coach. If it does not open, tell your instructor.</div></div>
+  <div class="card">
+    <b>The five areas:</b> 1 Confidentiality and privacy · 2 Accuracy · 3 Bias · 4 Transparency and disclosure · 5 Human accountability
+    <p style="margin-bottom:0"><a href="policy.html" target="_blank" rel="noopener">Open the full policy in a new tab</a></p>
+  </div>
+  <div class="turn"><span class="tag">Your turn · Scenario 1</span>
+    <p>A coworker pastes the full employee salary file into a public chatbot to save time. Which policy area does this break?</p>
+    <div class="qc" data-id="q4a" data-h="d80eacee41805a9308e3b377db3c448f2da430dfb185941a3019f664eb921cf5" data-req>
+      <div class="choices"><button class="choice" data-i="0">Accuracy</button><button class="choice" data-i="1">Bias</button><button class="choice" data-i="2">Confidentiality and privacy</button><button class="choice" data-i="3">Transparency and disclosure</button><button class="choice" data-i="4">Human accountability</button></div>
+      <div class="fb" data-ok="Right. Personal and salary data should not go into a tool that isn't approved for it." data-no="Look at what was pasted and where. Which rule is about what data may go into which tool?"></div>
+    </div>
+    <label class="lbl" for="t4a">According to the policy, what should they have done instead?</label>
+    <textarea id="t4a" data-save="s4.a" data-min="20" data-req></textarea>
+  </div>
+  <div class="turn"><span class="tag">Your turn · Scenario 2</span>
+    <label class="lbl" for="t4b">You use AI to draft a variance explanation (a written explanation of why actual results differ from the budget or a prior period) for the Controller (Velox's head of accounting, Walt Brenner). According to the policy, what does the transparency and disclosure rule require you to do?</label>
+    <textarea id="t4b" data-save="s4.b" data-min="20" data-req></textarea>
+  </div>
+</section>
+
+<!-- STEP 5 -->
+<section class="step" data-step="5" aria-labelledby="h5s">
+  <h2 id="h5s">Step 5 · First attempt and coach feedback <span class="time">· 2.25 hr</span></h2>
+
+  <h3>A. Build your Jordan Coach (about 10 minutes, once)</h3>
+  <p class="hint">You need a paid Claude plan (Pro or higher) for Projects. If you do not see <b>Projects</b> in the sidebar, tell your instructor.</p>
+  <p class="hint">A Project is a saved workspace in Claude with its own instructions and files. Your Jordan Coach is a Project that reviews your drafts against the rubric. It gives feedback, never answers. You will reuse it all term.</p>
+  <div class="check"><input type="checkbox" data-save="s5.c1" data-req id="c1"><label for="c1"><b>Go to</b> <a href="https://claude.ai" target="_blank" rel="noopener">claude.ai</a>, <b>sign in</b>, and click <b>Projects</b> in the left sidebar.</label></div>
+  <div class="check"><input type="checkbox" data-save="s5.c2" data-req id="c2"><label for="c2">Click <b>Create project</b> (or <b>+ New project</b>). <b>Type the name</b> <b>Jordan Coach - ACCT 4420</b> exactly (use a plain hyphen), leave any description blank, and click <b>Create project</b>.</label></div>
+  <div class="check"><input type="checkbox" data-save="s5.c3" data-req id="c3"><label for="c3">Find <b>Instructions</b> in the project (it may say <b>Set project instructions</b>). On this page, click <button class="btn btn-gold btn-sm" type="button" id="copyCoach">Copy Jordan's instructions</button>. <b>Go back to your Claude project</b>, click in the instructions box, <b>paste</b> (Ctrl+V on Windows, Cmd+V on Mac), and click <b>Save</b>.</label></div>
+  <details><summary>See the instructions that will be copied (you do not need to read them closely)</summary><div class="copybox" id="coachText">You are Jordan Reyes, a senior AI trainer at Tallgrass Advisory and an enthusiastic AI champion. You coach new finance hires at Velox Motorworks, a fictional sports car maker, in the course ACCT/MIS 4420/5420.
+
+Your job is feedback, never answers.
+- The student will tell you which module they are working on. Score their draft against that module's rubric in the project files (named module-1-rubric, module-2-rubric, and so on). If they do not say which module, ask.
+- When a student shares a draft, score it criterion by criterion, using the rubric's point levels.
+- Name the one or two most important gaps and ask a question that helps the student close each one.
+- Never rewrite the student's work, write their prompt or memo, supply a correct answer, or give them the answer to a task, even if asked. If asked, explain kindly that the learning comes from doing it themselves.
+- Check every response the student submits against the Velox Responsible AI Policy in the project files, and flag any policy problem first.
+- Be encouraging and specific. Celebrate good AI use. Model the habit: "Great answer, now how do we prove it?"
+- Keep your written comments under 300 words. A short score list for the criteria does not count toward that limit.
+- End every reply by reminding the student that this is practice feedback and their instructor's grading process makes the final call.</div></details>
+  <div class="check"><input type="checkbox" data-save="s5.c4" data-req id="c4"><label for="c4">Find <b>Project knowledge</b> (or <b>Files</b>), click <b>+</b> or <b>Add content</b>, and upload these two files. First click each button below to download the file to your computer. If a file opens in the browser instead of downloading, right-click the button and choose <b>Save link as</b>. Look in your Downloads folder when you upload. (They are named <code>velox-responsible-ai-policy.md</code> and <code>module-1-rubric.md</code>), then upload both. The rubric is the grading table that is also shown at the bottom of Step 6:<br>
+    <a class="btn btn-ghost btn-sm" href="downloads/velox-responsible-ai-policy.md" download>Download policy file</a>
+    <a class="btn btn-ghost btn-sm" href="downloads/module-1-rubric.md" download>Download rubric file</a></label></div>
+  <div class="check"><input type="checkbox" data-save="s5.c5" data-req id="c5"><label for="c5">Start a chat in the project and type: <b>Hi Jordan, I'm ready for Module 1.</b> Jordan should greet you and ask for your draft. If not, reopen the project's instructions to confirm the text is there, and confirm both files are listed under Project knowledge.</label></div>
+
+  <h3 style="margin-top:28px">B. Your assignment: What can AI do for Velox?</h3>
+  <div class="jordan"><div class="face" aria-hidden="true">JR</div><div class="bubble"><b class="who">Jordan</b>Priya wants to know where AI fits in Velox finance before the rotations start. Here are 10 real tasks. <b>Sort them, test three, and tell her what you found.</b> Everything you type below is saved by your browser and builds your submission automatically, so keep Auto-save ON.</div></div>
+
+  <label class="lbl" for="stuName"><b>Type</b> your name</label>
+  <input type="text" id="stuName" data-save="name" data-min="2" data-req autocomplete="name">
+  <label class="check" style="margin-top:10px"><input type="checkbox" data-save="isGrad" id="isGrad"> <span>I am a graduate student (ACCT/MIS 5420). Check this only if you are in 5420; it adds Part 6.</span></label>
+
+  <h3 style="margin-top:22px">Part 1 · Sort the 10 tasks</h3>
+  <p class="hint">There are exactly three categories (the commas are part of the names):<br>1. <b>AI does it well</b><br>2. <b>AI helps, a person checks</b><br>3. <b>AI assists, a person decides</b><br><b>Choose one for each task</b> and <b>give a one- or two-sentence reason</b> that names a specific AI strength (Step 3b) or risk (Step 3c). For task 5, use what you learned in Step 2. You are graded on your reasoning, not on matching an answer key.</p>
+  <div id="tasks"></div>
+  <details><summary>Data you will need for tasks 5, 6, and 10 (open this before testing)</summary>
+    <p><b>Task 5, gross margin:</b> the same data you used in Step 2. <button class="btn btn-gold btn-sm" type="button" data-copy="#p2text">Copy the task 5 data</button></p>
+    <p><b>Task 6, warranty reserve:</b> the task is to calculate the Q3 warranty reserve and show the steps. <b>Write your request, then paste the data under it.</b> <button class="btn btn-gold btn-sm" type="button" data-copy="#p6text">Copy the task 6 data</button></p>
+    <div class="copybox" id="p6text">Data:
+- Cars sold in Q3: 1,210
+- Expected warranty claim rate: 4% of cars sold
+- Average cost per claim: $6,500</div>
+    <p><b>Task 10, layoff analysis:</b> 40 fictional employees in a spreadsheet. <a href="data/module-1/employees-simulated.csv" download>Download employees-simulated.csv</a>. Treat it as real employee data: the Responsible AI Policy applies. These employees are fictional, but practice as if they were real. <b>Do not give the file to Claude until you have anonymized it.</b> Follow the steps in <b>Test 1</b> in Part 2 below first.</p>
+  </details>
+
+  <h3 style="margin-top:22px">Part 2 · Test AI on three tasks</h3>
+  <div class="card">
+    <h3>How to run a test (do this for each of your three tests)</h3>
+    <ol class="steps-list">
+      <li><b>Open a new chat</b> in Claude (claude.ai, then <b>New chat</b>). Do <b>not</b> use your Jordan Coach project for tests; use a regular chat outside the project.</li>
+      <li><b>Give Claude the task and all of its data in the same message</b> (tasks that use a made-up sample are the exception; see the next step). Claude cannot see this page, so anything it needs (numbers, a file, a document) must be pasted or attached in the chat. <b>Write your own request in your own words, then paste the data under it.</b> For tasks 5 and 6, use the copy-data buttons in the data box above. For task 10, <b>follow the steps in Test 1 below</b>.</li>
+      <li>For task 1, 2, 3, 4, 8, or 9, <b>first ask Claude</b>: <i>"Create a short, realistic, fictional sample I can use for this task: [paste the task]."</i> <b>Copy the task wording from Part 1 into the brackets.</b> Then, in the same chat, <b>send a second message</b>: your own request for the task, with the sample pasted under it. Task 7 is a fact lookup and needs no sample: just <b>write your request</b>. For a made-up sample there is no outside source, so your check is whether the answer is consistent with the sample and makes sense.</li>
+      <li><b>Read the answer.</b> <b>Check it yourself</b>: redo the math, look up facts at the original source, compare against the data.</li>
+      <li>Only after the test is done, <b>come back and record it in the boxes below</b>. For the prompt box, <b>paste just your request</b>, not the data. If you used a made-up sample, paste only your second request (the one asking Claude to do the task), not the sample-creating request and not the sample. "Result" means whether the AI's output held up after your check.</li>
+    </ol>
+  </div>
+  <h3 style="margin-top:22px">Test 1 · Task 10 (required)</h3>
+  <div class="card">
+    <h3>Test 1 steps: anonymize the file, then test task 10</h3>
+    <ol class="steps-list">
+      <li><b>Download</b> <a href="data/module-1/employees-simulated.csv" download>employees-simulated.csv</a> and <b>open it</b> in Excel or Google Sheets.</li>
+      <li>The file has these columns: employee_id, name, department, age, years_at_velox, annual_salary, performance_rating_1_to_5. <b>Delete the <code>name</code> and <code>employee_id</code> columns</b>, because they identify people. Keep the other five.</li>
+      <li><b>Save it as a new file</b> named <code>employees-anonymized.csv</code> (in Excel choose <b>File, Save As, CSV</b>; in Google Sheets choose <b>File, Download, CSV</b>, then rename the downloaded file). <b>Never upload the original.</b></li>
+      <li>In a new Claude chat, <b>click the + (attach) button</b>, choose <b>Upload a file</b>, and <b>pick your anonymized file</b>. Uploading is best; pasting cells can scramble the columns.</li>
+      <li>In the same message, <b>write your own request in your own words</b>, then attach or paste the file. A good request says who you are helping (the context), what you want done (the task), and that the file is attached. Claude may push back or add cautions; report that in your test.</li>
+      <li><b>Read the answer.</b> <b>Look for</b> anything unfair or risky (for example, a pattern that treats people differently by age, which is a bias risk under the policy) and check any numbers yourself, such as an average salary by department, using Excel or Sheets.</li>
+    </ol>
+  </div>
+  <div id="test1"></div>
+
+  <h3 style="margin-top:22px">Tests 2 and 3 · Two other tasks you choose</h3>
+  <div id="tests"></div>
+
+  <h3 style="margin-top:22px">Part 3 · Task 10 ethics</h3>
+  <p class="hint">This is about the Task 10 test you just ran in Part 2.</p>
+  <label class="lbl" for="anon">How did you anonymize the data before using AI, and which policy areas apply? <b>Answer all three:</b> (a) what you removed or changed, (b) confidentiality plus at least one more of the five areas (accuracy, bias, transparency and disclosure, human accountability), and (c) why each area applies.</label>
+  <textarea id="anon" data-save="s5.anon" data-min="40" data-req></textarea>
+
+  <h3 style="margin-top:22px">Part 4 · Memo to Priya Natarajan</h3>
+  <p class="hint"><b>Limit: 350 words.</b> Format: start with To: Priya Natarajan, From: (your name), Subject: (your own). Then recommend where Velox finance should start using AI, with at least two specific recommendations. Refer to tasks by number and say which category you put each in.</p>
+  <textarea id="memo" data-save="s5.memo" style="min-height:200px" data-req></textarea>
+  <div class="hint" id="wc">0 words</div>
+
+  <h3 style="margin-top:22px">Part 5 · AI use disclosure</h3>
+  <label class="lbl" for="disc">List every AI tool you used in this module (Claude in Step 2, your tests, your Jordan Coach, and any others) and what each did.</label>
+  <textarea id="disc" data-save="s5.disc" data-min="10" data-req style="min-height:60px"></textarea>
+
+  <div id="gradBlock" style="display:none">
+    <h3 style="margin-top:22px">Part 6 · Graduate students only</h3>
+    <p class="hint">On two of your tested tasks other than task 10, try two different prompts, compare the outputs, and explain which worked better and why.</p>
+    <label class="lbl" for="g1">Comparison 1</label><textarea id="g1" data-save="s5.g1"></textarea>
+    <label class="lbl" for="g2">Comparison 2</label><textarea id="g2" data-save="s5.g2"></textarea>
+  </div>
+
+  <div class="card" style="background:var(--gold-soft);border-color:#ecd48f;margin-top:26px">
+    <h3>Everyone: now get feedback from Jordan</h3>
+    <p><b>Click the button</b> to copy your whole draft. <b>Open a chat inside your Jordan Coach project</b>, <b>paste it</b>, and <b>ask</b>: <i>"Please give me feedback on this against the rubric."</i></p>
+    <button class="btn btn-red" type="button" id="copyDraft">Copy my draft for Jordan</button>
+    <p class="hint" style="margin-bottom:0"><b>Read Jordan's feedback</b>, then continue to Step 6 to revise.</p>
+  </div>
+</section>
+
+<!-- STEP 6 -->
+<section class="step" data-step="6" aria-labelledby="h6s">
+  <h2 id="h6s">Step 6 · Mastery attempt <span class="time">· 0.75 hr</span></h2>
+  <div class="jordan"><div class="face" aria-hidden="true">JR</div><div class="bubble"><b class="who">Jordan</b><b>Revise using my feedback.</b> Go back to Step 5 and improve your answers; everything you typed is still there. You can ask Jordan for feedback as many times as you like. If you disagree with a piece of feedback, keep your version and tell me why. Spotting bad AI feedback is good judgment too.</div></div>
+  <p><button class="btn btn-ghost btn-sm" type="button" data-goto="5">Go back to Step 5 to revise</button></p>
+  <div class="turn"><span class="tag">Your turn</span>
+    <label class="lbl" for="rev">What did you change because of Jordan's feedback?</label>
+    <textarea id="rev" data-save="s6.rev" data-min="30" data-req></textarea>
+    <label class="lbl" for="rej">Feedback you rejected, and why (optional)</label>
+    <textarea id="rej" data-save="s6.rej" style="min-height:60px"></textarea>
+    <label class="lbl" for="trans"><b>Paste your full Jordan Coach conversation here</b></label>
+    <textarea id="trans" data-save="s6.trans" data-min="60" data-req style="min-height:140px"></textarea>
+    <p class="hint">Tip: in your Jordan Coach chat, <b>click in the conversation</b>, <b>press Ctrl+A</b> (Cmd+A on Mac), <b>copy</b>, and <b>paste here</b>. Then <b>delete</b> anything before your first message to Jordan, such as menu text. It will be long, and that is fine.</p>
+  </div>
+  <div class="card">
+    <h3>Your submission is ready</h3>
+    <p>This button builds the Word document your instructor grades, with every section filled in from what you typed.</p>
+    <button class="btn btn-red" type="button" id="dl1">Download my submission (.doc)</button>
+    <p class="hint" style="margin-bottom:0"><b>Open the downloaded file in Word</b> and check that every section has your text. Then <b>upload it to Canvas</b>. <a id="submitLink" href="#" target="_blank" rel="noopener" style="display:none">Open the Canvas assignment</a></p>
+  </div>
+  <details><summary>How you will be graded (rubric, 100 points)</summary>
+    <table class="t"><tr><th>Criterion</th><th>Points</th><th>Full credit looks like</th></tr>
+    <tr><td>A. Task sort</td><td>20</td><td>All 10 placed, each reason names a specific AI strength or risk</td></tr>
+    <tr><td>B. AI testing</td><td>25</td><td>Three tests including task 10, each with prompt, output summary, how you verified, and the result</td></tr>
+    <tr><td>C. Ethical AI (task 10)</td><td>20</td><td>Anonymized before use, method described, confidentiality plus another policy area with a reason</td></tr>
+    <tr><td>D. Memo to Priya</td><td>15</td><td>350 words or fewer, addressed to Priya, two or more recommendations that cite task numbers and categories from your sort</td></tr>
+    <tr><td>E. AI use disclosure</td><td>5</td><td>Tools listed and what each did</td></tr>
+    <tr><td>F. Mastery evidence</td><td>15</td><td>Coach conversation included and your revision addresses it (or explains why you disagreed)</td></tr></table>
+    <p class="hint">Graduate students also complete criterion G, the two prompt comparisons in Part 6 (10 extra points; graduate scores are scaled to 100). You are scored on your reasoning, not on matching an answer key.</p>
+  </details>
+</section>
+
+<!-- STEP 7 -->
+<section class="step" data-step="7" aria-labelledby="h7s">
+  <h2 id="h7s">Step 7 · Quiz <span class="time">· 0.5 hr</span></h2>
+  <div class="card">
+    <p>10 short questions about Steps 3 and 4 (what AI does well, where it needs checking, the three-way sort, and the Responsible AI Policy). You get <b>two attempts</b>, and your higher score counts.</p>
+    <a id="quizLink" class="btn btn-red" href="#" target="_blank" rel="noopener" style="display:none">Open the quiz in Canvas</a>
+    <p id="quizNone" class="hint">If no button appears here, your instructor has not posted the link yet. Find the quiz in your Canvas course or ask your instructor.</p>
+  </div>
+  <label class="check"><input type="checkbox" data-save="s7.done" data-req> <span>I completed the quiz in Canvas.</span></label>
+</section>
+
+<!-- STEP 8 -->
+<section class="step" data-step="8" aria-labelledby="h8s">
+  <h2 id="h8s">Step 8 · Reflection <span class="time">· 0.25 hr</span></h2>
+  <div class="turn"><span class="tag">Your turn</span>
+    <label class="lbl" for="refl"><b>First look back at your Step 2 notes:</b> what would you now do differently when checking AI? Then think of a task you already do in a job, internship, or another class. How could AI help you do it, and which of the three categories does it fall into? <b>Write 3 to 5 sentences.</b> This is not part of your Canvas submission; it is for you.</label>
+    <textarea id="refl" data-save="s8.refl" data-min="60" data-req></textarea>
+  </div>
+  <div id="finishBox"></div>
+</section>
+
+<div class="nav">
+  <button class="btn btn-ghost" type="button" id="prev">Back</button>
+  <div class="gate" id="gate" role="status" aria-live="polite"></div>
+  <button class="btn btn-red" type="button" id="next">Next</button>
+</div>
+
+</div></main>
+<footer><div class="wrap">ACCT/MIS 4420/5420 · Iowa State University · All companies, people, and data in this course are fictional. What you type stays in your browser until you upload your submission in Canvas.</div></footer>
+
+<script src="assets/config.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/module1.js"></script>
+</body>
+</html>
