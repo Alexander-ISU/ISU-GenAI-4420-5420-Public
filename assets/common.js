@@ -54,7 +54,7 @@ window.VeloxQC=(function(){
     const rvParam = new URLSearchParams(location.search).get("review");
     if(true){
       const N = rm ? rm[1] : "", FLAG = "sys.rv" + N;
-      const REVIEW_HASH = "1a7a7818cc2f7bd7aa986ee0af4cea925985971690eead9c2a0edb7a78375331", REVIEW_SALT = "acct4420-review-v1:";
+      const REVIEW_HASH = "b64f826c357843ee3d076d7e73549ec2c227dcb10a1e2fc1e821b9a0001bf611", REVIEW_SALT = "acct4420-review-v1:";
       const sha = async s => Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)))).map(x=>x.toString(16).padStart(2,"0")).join("");
       const authed = store.get("sys.reviewOK","")===REVIEW_HASH;
       const wants = (rm && rvParam==="1") || rvParam==="all";
